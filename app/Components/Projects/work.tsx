@@ -24,7 +24,10 @@ import {
   SiNextdotjs,
   SiNodedotjs,
   SiPhp,
+  SiPostgresql,
   SiReact,
+  SiRust,
+  SiSolana,
   SiSocketdotio,
   SiTailwindcss,
   SiTypescript,
@@ -60,6 +63,8 @@ const PROJECT_IMAGES: Record<string, string | StaticImageData> = {
   tribtalk:
     "https://images.unsplash.com/photo-1587560699334-cc4ff634909a?w=800&auto=format&fit=crop",
   evoting: Evoting,
+  votechain: "/Screenshot%202026-11-19%20102905.png",
+  nova: "/Screenshot%202026-11-19%20102717.png",
   contactform: form,
   kreai: Krea,
   tracker: tracker,
@@ -69,6 +74,49 @@ const PROJECT_IMAGES: Record<string, string | StaticImageData> = {
 
 // Projects data (unchanged)
 const PROJECTS_DATA: Project[] = [
+  {
+    id: 9,
+    title: "VoteChain (Solana Voting dApp)",
+    description:
+      "Built and deployed a decentralized voting application on Solana using Rust, Anchor, and Next.js. Implemented secure on-chain election creation, candidate management, voter registration, vote casting, and real-time results using PDAs and Solana accounts.",
+    shortDescription: "Decentralized voting on Solana",
+    image: PROJECT_IMAGES.votechain,
+    technologies: ["Rust", "Solana", "Anchor", "Next.js", "Tailwind CSS"],
+    category: "fullstack",
+    github: "https://github.com/Delight007/Voting-Dapps",
+    live: "https://dvchain.vercel.app/",
+    featured: true,
+    stars: 0,
+    views: 0,
+    status: "Live",
+    icon: <FiCheckCircle className="w-5 h-5" />,
+  },
+  {
+    id: 10,
+    title: "Nova NFT Marketplace",
+    description:
+      "Built a full-stack NFT marketplace on Solana using Rust, Anchor, Next.js, Node.js, Express, and PostgreSQL. Implemented wallet authentication, NFT creation, on-chain listing, purchasing, and delisting, with IPFS/Arweave integration for NFT metadata and asset storage.",
+    shortDescription: "Full-stack Solana NFT marketplace",
+    image: PROJECT_IMAGES.nova,
+    technologies: [
+      "Rust",
+      "Solana",
+      "Anchor",
+      "Next.js",
+      "Tailwind CSS",
+      "Express",
+      "Node.js",
+      "PostgreSQL",
+    ],
+    category: "fullstack",
+    github: "https://github.com/Delight007/nova-nft-marketplace",
+    live: "https://nova-nft-marketplace.vercel.app/",
+    featured: true,
+    stars: 0,
+    views: 0,
+    status: "Live",
+    icon: <FiShoppingCart className="w-5 h-5" />,
+  },
   {
     id: 1,
     title: "Engagement Tracker",
@@ -301,6 +349,10 @@ export default function Projects() {
       CSS: <SiCss />,
       "React.js": <SiReact />,
       JavaScript: <SiJavascript />,
+      Rust: <SiRust />,
+      Solana: <SiSolana />,
+      Anchor: <FiCodesandbox />,
+      "PostgreSQL": <SiPostgresql />,
     };
     return iconMap[tech] || <FiCodesandbox className="w-3 h-3" />;
   };

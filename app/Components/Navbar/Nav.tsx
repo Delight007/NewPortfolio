@@ -1,4 +1,5 @@
 import { motion } from "framer-motion";
+import Image from "next/image";
 import { useContext, useEffect, useRef, useState } from "react";
 import { FaMoon, FaSun } from "react-icons/fa";
 import MobileNav from "../Mobilenav/MobileNav";
@@ -85,7 +86,13 @@ export default function Nav() {
       >
         <div className="w-full flex justify-between items-center px-6 mx-auto">
           <div className="flex items-center">
-            <span className="logo-text text-2xl lg:text-3xl">&lt;/&gt;</span>
+            <Image
+              src="/Isolated%20black%20metallic%20LG%20monogram.png"
+              alt="Levi Lafiya Gana logo"
+              width={1280}
+              height={1280}
+              className="h-10 w-10 rounded-xl bg-white p-1 object-contain"
+            />
           </div>
 
           <div className="hidden md:flex items-center space-x-2 relative">

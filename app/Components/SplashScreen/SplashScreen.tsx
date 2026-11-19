@@ -1,4 +1,5 @@
 import { AnimatePresence, motion } from "framer-motion";
+import Image from "next/image";
 import { useEffect, useState } from "react";
 
 const SplashScreen = ({ onComplete }) => {
@@ -48,14 +49,13 @@ const SplashScreen = ({ onComplete }) => {
               delay: 0.2,
             }}
           >
-            {/* Radial glow */}
-            <motion.div
-              className="splash-glow"
-              initial={{ opacity: 0, scale: 0.5 }}
-              animate={{ opacity: [0, 0.5, 0.3], scale: [0.5, 1.2, 1] }}
-              transition={{ duration: 2, ease: "easeOut" }}
+            <Image
+              src="/Isolated%20black%20metallic%20LG%20monogram.png"
+              alt="Levi Lafiya Gana logo"
+              width={1280}
+              height={1280}
+              className="splash-logo relative z-10 rounded-2xl bg-white p-3"
             />
-            <span className="logo-text text-6xl md:text-8xl relative z-10 !text-white ">&lt;/&gt;</span>
           </motion.div>
         </div>
       )}

@@ -24,38 +24,90 @@ export const portfolioKnowledge = {
   },
 
   skills: {
-    programmingLanguages: ["JavaScript", "TypeScript", "PHP", "Rust"],
+    programmingLanguages: [
+      "JavaScript (ES6+)",
+      "TypeScript",
+      "Rust",
+      "PHP",
+      "SQL",
+      "HTML5",
+      "CSS3",
+    ],
 
-    frontend: ["React.js", "Next.js", "Vue.js"],
+    frontend: [
+      "React.js",
+      "Next.js",
+      "Vue.js",
+      "Tailwind CSS",
+      "Chart.js",
+      "MUI",
+      "Chakra UI",
+      "Radix UI",
+      "Three.js",
+    ],
 
     mobile: ["React Native", "Expo"],
 
     stylingAndUI: [
-      "Tailwind CSS",
-      "Radix UI",
       "Framer Motion",
-      "Swiper JS",
-      "React Icons",
+      "Chakra UI",
+      "Radix UI",
+      "MUI",
     ],
 
-    stateManagement: ["Redux", "Zustand"],
+    stateManagement: ["Redux", "Zustand", "React Query"],
 
     dataAndApi: [
-      "React Query",
-      "Firebase",
-      "Firestore",
       "REST APIs",
-      "Fetch",
-      "Axios",
+      "GraphQL",
+      "API integration",
+      "Socket.IO",
+      "JWT",
+      "OAuth",
     ],
 
-    backend: ["PHP", "Firebase"],
+    backend: [
+      "Node.js",
+      "Express.js",
+      "Mongoose",
+      "Prisma",
+      "PHP",
+    ],
 
-    cloudAndMedia: ["Cloudinary"],
+    databases: ["MongoDB", "PostgreSQL", "MySQL", "Firebase", "Supabase", "Redis"],
 
-    blockchain: ["Solana", "Anchor"],
+    blockchain: [
+      "Solana",
+      "Anchor framework",
+      "Rust smart contracts",
+      "Solana Wallet Adapter",
+      "PDA and account design",
+      "On-chain program integration with Next.js",
+    ],
 
-    developmentTools: ["Git", "GitHub", "Node.js", "npm"],
+    developmentTools: [
+      "Docker",
+      "GitHub Actions",
+      "AWS",
+      "Google Cloud Platform",
+      "Vercel",
+      "Netlify",
+      "Render",
+      "Make.com",
+      "Git",
+      "Figma",
+    ],
+
+    testing: ["Jest", "Cypress", "React Testing Library", "Postman"],
+
+    other: [
+      "SEO",
+      "UI/UX",
+      "Web Accessibility (WCAG)",
+      "Real-time systems",
+      "Performance optimization",
+      "Agile",
+    ],
   },
 
   experience: [
@@ -92,28 +144,61 @@ export const portfolioKnowledge = {
 
   projects: [
     {
-      name: "Solana Voting dApp",
+      name: "VoteChain (Solana Voting dApp)",
 
       category: "Blockchain / Decentralized Application",
 
-      description:
-        "A decentralized voting application built with Solana, Anchor and Next.js.",
+      github: "https://github.com/Delight007/Voting-Dapps",
 
-      technologies: ["Solana", "Anchor", "Rust", "Next.js", "TypeScript"],
+      description:
+        "Built and deployed a decentralized voting application on Solana using Rust, Anchor, and Next.js. Implemented secure on-chain election creation, candidate management, voter registration, vote casting, and real-time results using PDAs and Solana accounts.",
+
+      technologies: ["Rust", "Solana", "Anchor", "Next.js", "Tailwind CSS"],
 
       features: [
-        "Wallet connection",
+        "On-chain election creation",
+        "Candidate management",
         "Voter registration",
-        "Candidate registration",
-        "Admin approval",
-        "Voting periods",
-        "Voting functionality",
-        "Election results",
-        "Voter profile",
+        "Vote casting",
+        "Real-time results",
+        "PDAs and Solana account design",
       ],
 
       explanation:
-        "The application demonstrates how a decentralized voting system can be implemented using a Solana smart contract and a modern Next.js frontend.",
+        "A decentralized voting application deployed at https://dvchain.vercel.app/.",
+    },
+
+    {
+      name: "Nova NFT Marketplace",
+
+      category: "Blockchain / NFT Marketplace",
+
+      github: "https://github.com/Delight007/nova-nft-marketplace",
+
+      description:
+        "Built a full-stack NFT marketplace on Solana using Rust, Anchor, Next.js, Node.js, Express, and PostgreSQL. Implemented wallet authentication, NFT creation, on-chain listing, purchasing, and delisting, with IPFS/Arweave integration for NFT metadata and asset storage.",
+
+      technologies: [
+        "Rust",
+        "Solana",
+        "Anchor",
+        "Next.js",
+        "Tailwind CSS",
+        "Express",
+        "Node.js",
+        "PostgreSQL",
+      ],
+
+      features: [
+        "Wallet authentication",
+        "NFT creation",
+        "On-chain listing and purchasing",
+        "NFT delisting",
+        "IPFS/Arweave metadata and asset storage",
+      ],
+
+      explanation:
+        "A full-stack Solana NFT marketplace available at https://nova-nft-marketplace.vercel.app/.",
     },
 
     {
@@ -266,7 +351,24 @@ export const portfolioKnowledge = {
   },
 
   technologiesByProject: {
-    "Solana Voting dApp": ["Solana", "Anchor", "Rust", "Next.js", "TypeScript"],
+    "VoteChain (Solana Voting dApp)": [
+      "Rust",
+      "Solana",
+      "Anchor",
+      "Next.js",
+      "Tailwind CSS",
+    ],
+
+    "Nova NFT Marketplace": [
+      "Rust",
+      "Solana",
+      "Anchor",
+      "Next.js",
+      "Tailwind CSS",
+      "Express",
+      "Node.js",
+      "PostgreSQL",
+    ],
 
     "Personal Platter": [
       "Next.js",
@@ -300,7 +402,7 @@ export const portfolioKnowledge = {
       question: "What technologies does Levi use?",
 
       answer:
-        "Levi works with JavaScript, TypeScript, React.js, Next.js, Vue.js, React Native, Expo, Tailwind CSS, Redux, Zustand, React Query, PHP, Firebase, Solana, Anchor and Rust.",
+        "Levi works with JavaScript, TypeScript, Rust, PHP, SQL, React, Next.js, Vue.js, React Native, Expo, Tailwind CSS, Redux, Zustand, React Query, Node.js, Express, PostgreSQL, MongoDB, Solana, Anchor, Docker, AWS, and Google Cloud, along with testing and accessibility tools.",
     },
 
     {
@@ -328,7 +430,7 @@ export const portfolioKnowledge = {
       question: "What is Levi's main blockchain project?",
 
       answer:
-        "His main blockchain project in this knowledge base is the Solana Voting dApp, a decentralized voting application built with Solana, Anchor, Rust, Next.js and TypeScript.",
+        "VoteChain is a Solana voting dApp built with Rust, Anchor, Next.js, and Tailwind CSS. Nova NFT Marketplace is another blockchain project built on Solana with Rust, Anchor, Next.js, Express, and PostgreSQL.",
     },
 
     {

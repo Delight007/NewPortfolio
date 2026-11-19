@@ -43,9 +43,9 @@ export const metadata: Metadata = {
     locale: "en_US",
   },
   icons: {
-    icon: "/favicon.svg",
-    shortcut: "/favicon.svg",
-    apple: "/favicon.svg",
+    icon: "/Isolated%20black%20metallic%20LG%20monogram.png",
+    shortcut: "/Isolated%20black%20metallic%20LG%20monogram.png",
+    apple: "/Isolated%20black%20metallic%20LG%20monogram.png",
   },
 };
 

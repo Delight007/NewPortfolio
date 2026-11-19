@@ -13,6 +13,9 @@ import {
 import { FiBox, FiShield, FiTarget, FiZap } from "react-icons/fi";
 import {
   SiCloudinary,
+  SiChakraui,
+  SiChartdotjs,
+  SiCypress,
   SiCss,
   SiDocker,
   SiExpo,
@@ -20,25 +23,43 @@ import {
   SiFigma,
   SiFirebase,
   SiGit,
+  SiGithubactions,
+  SiGooglecloud,
+  SiGraphql,
   SiHtml5,
+  SiJest,
   SiJavascript,
   SiJira,
+  SiMake,
+  SiMongoose,
   SiMongodb,
+  SiMysql,
   SiMui,
   SiNetlify,
   SiNextdotjs,
   SiNodedotjs,
   SiPhp,
+  SiPostgresql,
+  SiPostman,
+  SiPrisma,
   SiReact,
   SiReactquery,
+  SiRadixui,
+  SiRedis,
+  SiRender,
+  SiRedux,
+  SiRust,
+  SiSolana,
   SiReactrouter,
   SiSlackware,
   SiSocketdotio,
+  SiSupabase,
   SiSvelte,
   SiTailwindcss,
   SiTestinglibrary,
   SiThreedotjs,
   SiTypescript,
+  SiVuedotjs,
   SiVercel,
 } from "react-icons/si";
 import { TbApi, TbBrandReactNative } from "react-icons/tb";
@@ -70,7 +91,7 @@ export default function Skills() {
       icon: <SiFirebase className="w-7 h-7" style={{ color: "#FFCA28" }} />,
     },
     {
-      name: "Tailwind",
+      name: "Tailwind CSS",
       icon: <SiTailwindcss className="w-7 h-7" style={{ color: "#06B6D4" }} />,
     },
     {
@@ -193,6 +214,154 @@ export default function Skills() {
     {
       name: "PHP",
       icon: <SiPhp className="w-7 h-7" style={{ color: "#777BB4" }} />,
+    },
+    {
+      name: "Rust",
+      icon: <SiRust className="w-7 h-7" style={{ color: "#DEA584" }} />,
+    },
+    {
+      name: "Rust Smart Contracts",
+      icon: <SiRust className="w-7 h-7" style={{ color: "#DEA584" }} />,
+    },
+    {
+      name: "SQL",
+      icon: <TbApi className="w-7 h-7" style={{ color: "#4479A1" }} />,
+    },
+    {
+      name: "Vue.js",
+      icon: <SiVuedotjs className="w-7 h-7" style={{ color: "#4FC08D" }} />,
+    },
+    {
+      name: "Redux",
+      icon: <SiRedux className="w-7 h-7" style={{ color: "#764ABC" }} />,
+    },
+    {
+      name: "Chart.js",
+      icon: <SiChartdotjs className="w-7 h-7" style={{ color: "#FF6384" }} />,
+    },
+    {
+      name: "Chakra UI",
+      icon: <SiChakraui className="w-7 h-7" style={{ color: "#319795" }} />,
+    },
+    {
+      name: "Radix UI",
+      icon: <SiRadixui className="w-7 h-7" style={{ color: "#161618" }} />,
+    },
+    {
+      name: "Solana",
+      icon: <SiSolana className="w-7 h-7" style={{ color: "#9945FF" }} />,
+    },
+    {
+      name: "Anchor Framework",
+      icon: <FiBox className="w-7 h-7" style={{ color: "#7C3AED" }} />,
+    },
+    {
+      name: "Solana Wallet Adapter",
+      icon: <SiSolana className="w-7 h-7" style={{ color: "#9945FF" }} />,
+    },
+    {
+      name: "PDA & Account Design",
+      icon: <FiTarget className="w-7 h-7" style={{ color: "#7C3AED" }} />,
+    },
+    {
+      name: "On-chain Program Integration with Next.js",
+      icon: <FiBox className="w-7 h-7" style={{ color: "#7C3AED" }} />,
+    },
+    {
+      name: "REST APIs",
+      icon: <TbApi className="w-7 h-7" style={{ color: "#2C6BFF" }} />,
+    },
+    {
+      name: "GraphQL",
+      icon: <SiGraphql className="w-7 h-7" style={{ color: "#E10098" }} />,
+    },
+    {
+      name: "JWT",
+      icon: <FiShield className="w-7 h-7" style={{ color: "#D63AFF" }} />,
+    },
+    {
+      name: "OAuth",
+      icon: <FiShield className="w-7 h-7" style={{ color: "#EB5424" }} />,
+    },
+    {
+      name: "Mongoose",
+      icon: <SiMongoose className="w-7 h-7" style={{ color: "#880000" }} />,
+    },
+    {
+      name: "Prisma",
+      icon: <SiPrisma className="w-7 h-7" style={{ color: "#2D3748" }} />,
+    },
+    {
+      name: "PostgreSQL",
+      icon: <SiPostgresql className="w-7 h-7" style={{ color: "#4169E1" }} />,
+    },
+    {
+      name: "MySQL",
+      icon: <SiMysql className="w-7 h-7" style={{ color: "#4479A1" }} />,
+    },
+    {
+      name: "Supabase",
+      icon: <SiSupabase className="w-7 h-7" style={{ color: "#3FCF8E" }} />,
+    },
+    {
+      name: "Redis",
+      icon: <SiRedis className="w-7 h-7" style={{ color: "#DC382D" }} />,
+    },
+    {
+      name: "GitHub Actions",
+      icon: <SiGithubactions className="w-7 h-7" style={{ color: "#2088FF" }} />,
+    },
+    {
+      name: "AWS",
+      icon: <FaRocket className="w-7 h-7" style={{ color: "#FF9900" }} />,
+    },
+    {
+      name: "Google Cloud",
+      icon: <SiGooglecloud className="w-7 h-7" style={{ color: "#4285F4" }} />,
+    },
+    {
+      name: "Render",
+      icon: <SiRender className="w-7 h-7" style={{ color: "#46E3B7" }} />,
+    },
+    {
+      name: "Make.com",
+      icon: <SiMake className="w-7 h-7" style={{ color: "#6D28D9" }} />,
+    },
+    {
+      name: "Jest",
+      icon: <SiJest className="w-7 h-7" style={{ color: "#C21325" }} />,
+    },
+    {
+      name: "Cypress",
+      icon: <SiCypress className="w-7 h-7" style={{ color: "#69D3A7" }} />,
+    },
+    {
+      name: "Postman",
+      icon: <SiPostman className="w-7 h-7" style={{ color: "#FF6C37" }} />,
+    },
+    {
+      name: "SEO",
+      icon: <FaChartLine className="w-7 h-7" style={{ color: "#4285F4" }} />,
+    },
+    {
+      name: "UI/UX",
+      icon: <FiBox className="w-7 h-7" style={{ color: "#7C3AED" }} />,
+    },
+    {
+      name: "Web Accessibility (WCAG)",
+      icon: <FiShield className="w-7 h-7" style={{ color: "#10B981" }} />,
+    },
+    {
+      name: "API Integration",
+      icon: <TbApi className="w-7 h-7" style={{ color: "#2C6BFF" }} />,
+    },
+    {
+      name: "Real-Time Systems",
+      icon: <SiSocketdotio className="w-7 h-7" style={{ color: "#010101" }} />,
+    },
+    {
+      name: "Performance Optimization",
+      icon: <FiZap className="w-7 h-7" style={{ color: "#F59E0B" }} />,
     },
   ];
 

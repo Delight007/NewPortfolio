@@ -1,4 +1,5 @@
 import { motion } from "framer-motion";
+import Image from "next/image";
 import { useContext, useState } from "react";
 import { FaMoon, FaSun } from "react-icons/fa";
 import { IoIosArrowDown } from "react-icons/io";
@@ -32,7 +33,13 @@ export default function Hero() {
         <div className="mx-auto max-w-6xl z-10 px-4 lg:px-0">
           <nav className="flex justify-between items-center">
             <div className="h-auto flex items-center">
-               <span className="logo-text text-2xl lg:text-3xl">&lt;/&gt;</span>
+              <Image
+                src="/Isolated%20black%20metallic%20LG%20monogram.png"
+                alt="Levi Lafiya Gana logo"
+                width={1280}
+                height={1280}
+                className="h-10 w-10 rounded-xl bg-white p-1 object-contain"
+              />
             </div>
             <div className="flex items-center lg:gap-4 gap-2">
               <button
@@ -56,7 +63,9 @@ export default function Hero() {
                 aria-label="Toggle Menu"
                 style={{ zIndex: 10001 }}
               >
-                <span className="menu-toggle-label !font-syne lg:text-lg text-sm">{menuLabel}</span>
+                <span className="menu-toggle-label !font-syne lg:text-lg text-sm">
+                  {menuLabel}
+                </span>
                 <div className="menu-toggle-icon lg:w-10 lg:h-10 w-5 h-5">
                   <span
                     className={`menu-line menu-line-top ${menuOpen ? "menu-line-cross-top" : ""}`}

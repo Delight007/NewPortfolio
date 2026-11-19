@@ -1,4 +1,5 @@
 import { motion } from "framer-motion";
+import Image from "next/image";
 import {
   FiArrowUpRight,
   FiCode,
@@ -118,7 +119,13 @@ export default function About() {
               </div>
               <div className="relative z-10">
                 <div className="w-12 h-12 bg-white rounded-xl flex items-center justify-center text-white font-bold text-xl ">
-                   <span className="logo-text text-xl !text-black">&lt;/&gt;</span>
+                  <Image
+                    src="/Isolated%20black%20metallic%20LG%20monogram.png"
+                    alt="Levi Lafiya Gana logo"
+                    width={1280}
+                    height={1280}
+                    className="h-12 w-12 object-contain"
+                  />
                 </div>
                 <div>
                   <p className="text-xs font-semibold text-emerald-500  uppercase tracking-widest mb-1">
