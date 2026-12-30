@@ -4,6 +4,9 @@ import {
   FiCode,
   FiCpu,
   FiEye,
+  FiLayers,
+  FiServer,
+  FiShield,
   FiSmartphone,
   FiZap,
 } from "react-icons/fi";
@@ -11,10 +14,28 @@ import {
 export default function Services() {
   const servicesList = [
     {
+      title: "Full-Stack Development",
+      icon: <FiLayers className="w-6 h-6" />,
+      description:
+        "End-to-end web products that connect polished interfaces with reliable APIs, data storage, and deployment.",
+    },
+    {
       title: "Frontend Web Development",
       icon: <FiCode className="w-6 h-6" />,
       description:
         "Modern, responsive, and stunning UI/UX designs using React, Next.js, Vue, and premium glassmorphic aesthetics.",
+    },
+    {
+      title: "Backend Development",
+      icon: <FiServer className="w-6 h-6" />,
+      description:
+        "Secure APIs, integrations, and data-driven services built to support reliable product experiences.",
+    },
+    {
+      title: "Solana & Blockchain Development",
+      icon: <FiShield className="w-6 h-6" />,
+      description:
+        "Solana applications and on-chain programs built with Rust and Anchor, integrated with user-facing web and mobile experiences.",
     },
     {
       title: "Mobile App Development",

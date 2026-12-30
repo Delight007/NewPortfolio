@@ -133,7 +133,7 @@ export default function Experience() {
           variants={itemVariants}
           className="lg:text-lg text-sm text-gray-500 dark:text-gray-400 max-w-2xl mb-16 leading-relaxed"
         >
-          Over 3+ years of building products that people actually use. From
+          More than 4 years of building products that people actually use. From
           startups to agencies, I've worn many hats — and loved every one.
         </motion.p>
 

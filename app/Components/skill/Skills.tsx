@@ -365,6 +365,154 @@ export default function Skills() {
     },
   ];
 
+  const principleNames = new Set([
+    "SEO",
+    "UI/UX",
+    "Web Accessibility (WCAG)",
+    "API Integration",
+    "Real-Time Systems",
+    "Performance Optimization",
+  ]);
+  const engineeringPrinciples = techStack.filter((tech) =>
+    principleNames.has(tech.name),
+  );
+
+  const disciplineDefinitions = [
+    {
+      title: "Frontend Engineering",
+      names: [
+        "Next.js",
+        "React",
+        "TypeScript",
+        "Tailwind CSS",
+        "HTML5",
+        "CSS3",
+        "JavaScript",
+        "Zustand",
+        "React Query",
+        "Framer Motion",
+        "Three.js",
+        "Svelte",
+        "Mantine UI",
+        "Material UI",
+        "Vue.js",
+        "Redux",
+        "Chart.js",
+        "Chakra UI",
+        "Radix UI",
+      ],
+    },
+    {
+      title: "Backend & API Engineering",
+      names: [
+        "Node.js",
+        "Express",
+        "EJS",
+        "PHP",
+        "REST APIs",
+        "GraphQL",
+        "JWT",
+        "OAuth",
+        "Mongoose",
+        "Prisma",
+        "PostgreSQL",
+        "MySQL",
+        "SQL",
+        "MongoDB",
+        "Firebase",
+        "Supabase",
+        "Redis",
+        "WebSocket",
+        "Socket.IO",
+      ],
+    },
+    {
+      title: "Blockchain Engineering",
+      names: [
+        "Rust",
+        "Rust Smart Contracts",
+        "Solana",
+        "Anchor Framework",
+        "Solana Wallet Adapter",
+        "PDA & Account Design",
+        "On-chain Program Integration with Next.js",
+      ],
+    },
+    {
+      title: "Mobile Engineering",
+      names: ["React Native", "Expo", "Agora (Video Call)"],
+    },
+    {
+      title: "Cloud, Delivery & Quality",
+      names: [
+        "Git",
+        "Vercel",
+        "Docker",
+        "Netlify",
+        "GitHub Actions",
+        "AWS",
+        "Google Cloud",
+        "Render",
+        "Make.com",
+        "Jest",
+        "Cypress",
+        "React Testing Library",
+        "Postman",
+        "Figma",
+        "Jira",
+        "Slack",
+        "Cloudinary",
+      ],
+    },
+  ];
+  const disciplineNames = new Set(
+    disciplineDefinitions.flatMap((discipline) => discipline.names),
+  );
+  const disciplineGroups = [
+    ...disciplineDefinitions.map((discipline) => ({
+      title: discipline.title,
+      technologies: techStack.filter(
+        (tech) =>
+          discipline.names.includes(tech.name) && !principleNames.has(tech.name),
+      ),
+    })),
+    {
+      title: "Additional Tools",
+      technologies: techStack.filter(
+        (tech) =>
+          !principleNames.has(tech.name) && !disciplineNames.has(tech.name),
+      ),
+    },
+  ].filter((group) => group.technologies.length > 0);
+
+  const renderTechGrid = (
+    technologies: typeof techStack,
+    keyPrefix: string,
+  ) => (
+    <div className="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 lg:grid-cols-6 gap-4">
+      {technologies.map((tech, idx) => (
+        <motion.div
+          key={`${keyPrefix}-${tech.name}-${idx}`}
+          initial={{ opacity: 0, y: 20 }}
+          whileInView={{ opacity: 1, y: 0 }}
+          viewport={{ once: true, amount: 0.1 }}
+          transition={{ duration: 0.4, delay: (idx % 6) * 0.1 }}
+          className="group relative rounded-xl border border-white/20 bg-transparent p-4 text-center transition-all duration-300 hover:border-white/40 hover:-translate-y-1"
+        >
+          <div className="absolute inset-0 pointer-events-none z-0">
+            <div className="absolute top-1/2 left-1/2 transform -translate-x-1/2 -translate-y-1/2 w-full h-full bg-gradient-to-r from-purple-900/5 to-cyan-900/5 rounded-2xl"></div>
+          </div>
+          <div className="mb-2 flex justify-center transition-transform group-hover:scale-110">
+            {tech.icon}
+          </div>
+          <span className="!text-xs !font-medium !text-gray-500 !group-hover:text-white !font-syne !cursor-pointer">
+            {tech.name}
+          </span>
+        </motion.div>
+      ))}
+    </div>
+  );
+
   // Soft Skills data
   const softSkills = [
     {
@@ -468,31 +616,27 @@ export default function Skills() {
           scalable, and beautiful applications.
         </motion.p>
 
-        {/* Tech Stack Grid */}
-        <div className="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 lg:grid-cols-6 gap-4">
-          {techStack.map((tech, idx) => (
-            <motion.div
-              key={idx}
-              initial={{ opacity: 0, y: 20 }}
-              whileInView={{ opacity: 1, y: 0 }}
-              viewport={{ once: true, amount: 0.1 }}
-              transition={{ duration: 0.4, delay: (idx % 6) * 0.1 }}
-              className="group relative rounded-xl border border-white/20 bg-transparent p-4 text-center transition-all duration-300 hover:border-white/40 hover:-translate-y-1"
-            >
-              {/* Gradient Background */}
-              <div className="absolute inset-0 pointer-events-none z-0">
-                <div className="absolute top-1/2 left-1/2 transform -translate-x-1/2 -translate-y-1/2 w-full h-full bg-gradient-to-r from-purple-900/5 to-cyan-900/5 rounded-2xl"></div>
+        <div className="mb-16">
+          <h3 className="text-2xl font-bold text-gray-900 dark:text-white mb-6">
+            Engineering Principles
+          </h3>
+          {renderTechGrid(engineeringPrinciples, "principle")}
+        </div>
+
+        <div>
+          <h3 className="text-2xl font-bold text-gray-900 dark:text-white mb-8">
+            Engineering Disciplines
+          </h3>
+          <div className="space-y-10">
+            {disciplineGroups.map((group) => (
+              <div key={group.title}>
+                <h4 className="text-lg font-semibold text-gray-800 dark:text-gray-200 mb-4">
+                  {group.title}
+                </h4>
+                {renderTechGrid(group.technologies, group.title)}
               </div>
-              {/* Icon with brand color */}
-              <div className="mb-2 flex justify-center transition-transform group-hover:scale-110">
-                {tech.icon}
-              </div>
-              {/* Label */}
-              <span className="!text-xs !font-medium !text-gray-500 !group-hover:text-white !font-syne !cursor-pointer">
-                {tech.name}
-              </span>
-            </motion.div>
-          ))}
+            ))}
+          </div>
         </div>
 
         {/* ─── Professional Soft Skills Section ─── */}

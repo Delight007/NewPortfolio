@@ -65,6 +65,8 @@ const PROJECT_IMAGES: Record<string, string | StaticImageData> = {
   evoting: Evoting,
   votechain: "/Screenshot%202026-11-19%20102905.png",
   nova: "/Screenshot%202026-11-19%20102717.png",
+  tggcl: "/Screenshot%202026-12-30%20115531.png",
+  trustlink: "/Screenshot%202026-12-30%20115954.png",
   contactform: form,
   kreai: Krea,
   tracker: tracker,
@@ -72,8 +74,41 @@ const PROJECT_IMAGES: Record<string, string | StaticImageData> = {
   fktDocs: fktDocs,
 };
 
-// Projects data (unchanged)
 const PROJECTS_DATA: Project[] = [
+  {
+    id: 11,
+    title: "TrustLink — Solana Escrow Platform",
+    description:
+      "Built a Solana-based platform that helps freelancers and clients agree on clear terms and manage milestone-based escrow payments. Developed the on-chain program with Rust and Anchor and built the application experience around the escrow workflow.",
+    shortDescription: "Milestone-based escrow on Solana",
+    image: PROJECT_IMAGES.trustlink,
+    technologies: ["Rust", "Solana", "Anchor", "React Native", "TypeScript"],
+    category: "fullstack",
+    github: null,
+    live: "https://trust-link-api.vercel.app/",
+    featured: true,
+    stars: 0,
+    views: 0,
+    status: "Live",
+    icon: <FiCodesandbox className="w-5 h-5" />,
+  },
+  {
+    id: 12,
+    title: "TGGCL — Corporate Landing Page",
+    description:
+      "Designed and built a landing page for TGGCL, a training, technology, and consulting company. The site presents its services, products, practical approach, and contact options to help individuals and businesses explore how TGGCL can support them.",
+    shortDescription: "Training, technology & consulting website",
+    image: PROJECT_IMAGES.tggcl,
+    technologies: ["Next.js", "TypeScript", "Responsive Design", "SEO"],
+    category: "frontend",
+    github: null,
+    live: "https://www.tggcl.biz/",
+    featured: true,
+    stars: 0,
+    views: 0,
+    status: "Live",
+    icon: <FiExternalLink className="w-5 h-5" />,
+  },
   {
     id: 9,
     title: "VoteChain (Solana Voting dApp)",

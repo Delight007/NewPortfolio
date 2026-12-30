@@ -6,9 +6,9 @@ import {
   FiGlobe,
   FiLayers,
   FiServer,
-  FiSmartphone,
   FiZap,
 } from "react-icons/fi";
+import { SiSolana } from "react-icons/si";
 export default function About() {
   const services = [
     {
@@ -17,14 +17,14 @@ export default function About() {
       desc: "React, Next.js & modern CSS — turning Figma frames into living, breathing interfaces.",
     },
     {
-      icon: FiSmartphone,
-      label: "Mobile",
-      desc: "React Native / Expo apps for iOS & Android, with performance that feels native.",
-    },
-    {
       icon: FiServer,
       label: "Backend",
       desc: "Node.js APIs, database design, and server architecture that scales without breaking a sweat.",
+    },
+    {
+      icon: SiSolana,
+      label: "Blockchain",
+      desc: "Solana programs with Rust and Anchor, on-chain workflows, and dApp integration.",
     },
     {
       icon: FiLayers,
@@ -74,7 +74,7 @@ export default function About() {
           variants={headerVariants}
           className="text-3xl sm:text-5xl md:text-6xl font-bold text-gray-900 dark:text-white leading-[1.1] tracking-tight !mb-5 max-w-3xl"
         >
-          Crafting Digital Experiences{" "}
+          Building Web & Blockchain Products{" "}
           <span className="relative inline-block">
             <span
               className=" !font-syne  !text-transparent lg:!text-6xl !text-2xl !font-semibold
@@ -94,10 +94,12 @@ export default function About() {
           variants={headerVariants}
           className="lg:text-lg text-sm text-gray-500 dark:text-gray-400 max-w-2xl mb-16 leading-relaxed "
         >
-          I'm Levi Lafiya Gana , a software engineer who obsesses over the details — the
-          half-second animation, the API response that never times out, the
-          layout that works perfectly on every screen. Four years in, the
-          obsession hasn't faded.
+          I&apos;m Levi Lafiya Gana, a full-stack and blockchain engineer with
+          4+ years building digital products. I work across responsive
+          frontends, reliable backends, and Solana dApps—writing on-chain
+          programs with Rust and Anchor and connecting them to polished user
+          experiences. I care about the details: performance, accessibility,
+          and security.
         </motion.p>
 
         {/* ══ BENTO GRID ══ */}
@@ -118,9 +120,9 @@ export default function About() {
                 <div className="absolute top-1/2 left-1/2 transform -translate-x-1/2 -translate-y-1/2 w-full h-full bg-gradient-to-r from-purple-900/5 to-cyan-900/5 rounded-2xl"></div>
               </div>
               <div className="relative z-10">
-                <div className="w-12 h-12 bg-white rounded-xl flex items-center justify-center text-white font-bold text-xl ">
+                <div className="w-12 h-12 rounded-xl flex items-center justify-center text-white font-bold text-xl overflow-hidden">
                   <Image
-                    src="/Isolated%20black%20metallic%20LG%20monogram.png"
+                    src="/logo.png"
                     alt="Levi Lafiya Gana logo"
                     width={1280}
                     height={1280}
@@ -132,11 +134,12 @@ export default function About() {
                     Software Engineer
                   </p>
                   <h3 className="text-2xl font-bold text-gray-900 dark:text-white mb-2">
-                    Full-Stack Developer
+                    Full-Stack & Blockchain Engineer
                   </h3>
                   <p className="text-sm text-gray-500 dark:text-gray-400 leading-relaxed">
-                    Based globally, collaborating seamlessly. I ship clean code,
-                    meet deadlines, and actually enjoy the hard problems.
+                    I build end-to-end products, from thoughtful interfaces and
+                    dependable APIs to Solana programs written with Rust and
+                    Anchor.
                   </p>
                 </div>
               </div>
@@ -145,8 +148,8 @@ export default function About() {
             {/* Stats */}
             <div className="grid grid-cols-2 gap-3">
               {[
-                { value: "9+", label: "Projects shipped" },
-                { value: "3+", label: "Years building" },
+                { value: "12+", label: "Projects shipped" },
+                { value: "4+", label: "Years building" },
                 { value: "3+", label: "Countries served" },
                 { value: "100%", label: "Passion-driven" },
               ].map(({ value, label }, idx) => (

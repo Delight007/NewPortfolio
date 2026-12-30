@@ -87,11 +87,11 @@ export default function Nav() {
         <div className="w-full flex justify-between items-center px-6 mx-auto">
           <div className="flex items-center">
             <Image
-              src="/Isolated%20black%20metallic%20LG%20monogram.png"
+              src="/logo.png"
               alt="Levi Lafiya Gana logo"
               width={1280}
               height={1280}
-              className="h-10 w-10 rounded-xl bg-white p-1 object-contain"
+              className="h-10 w-10 rounded-xl object-contain"
             />
           </div>
 

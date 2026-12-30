@@ -50,11 +50,11 @@ const SplashScreen = ({ onComplete }) => {
             }}
           >
             <Image
-              src="/Isolated%20black%20metallic%20LG%20monogram.png"
+              src="/logo.png"
               alt="Levi Lafiya Gana logo"
               width={1280}
               height={1280}
-              className="splash-logo relative z-10 rounded-2xl bg-white p-3"
+              className="splash-logo relative z-10 rounded-2xl"
             />
           </motion.div>
         </div>
